@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tournament App</title>
+
+<style>
+body{
+    background:#111;
+    color:white;
+    font-family:Arial,sans-serif;
+    padding:20px;
+}
+
+section{
+    background:#222;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:12px;
+    border:1px solid #444;
+}
+
+h2{
+    color:#00ff88;
+}
+
+button{
+    background:#00ff88;
+    color:black;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    margin:5px;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    border-radius:8px;
+    border:none;
+    margin-top:10px;
+}
+</style>
+</head>
+<body>
+
+<!-- Section 1 -->
+<section>
+    <h2>🏆 Tournament Information</h2>
+
+    <p>Tournament Time: Coming Soon</p>
+    <p>Entry Fee: Rs. 100</p>
+    
+
+    <p>
+        🥇 1st Place: Rs. 1,400<br>
+        🥈 2nd Place: Rs. 1,000<br>
+        🥉 3rd Place: Rs. 900
+    </p>
+</section>
+
+<!-- Section 2 -->
+<section>
+    <h2>💰 Deposit & Withdrawal</h2>
+
+    <p>JazzCash / Easypaisa Number:</p>
+    <h3>03228546397</h3>
+
+    <button>Deposit</button>
+    <button>Withdraw</button>
+</section>
+
+<!-- Section 3 -->
+<section>
+    <h2>🎮 Entry Code</h2>
+
+    <input type="text" value="FF2026ABC" readonly>
+
+    <br><br>
+
+    <button onclick="copyCode()">Copy Entry Code</button>
+</section>
+
+<!-- Section 4 -->
+<section>
+    <h2>🔐 Login With Google</h2>
+
+    <button>Login With Google</button>
+</section>
+
+<script>
+function copyCode() {
+    navigator.clipboard.writeText("FF2026ABC");
+    alert("Entry Code Copied!");
+}
+</script>
+
+</body>
+</html>
